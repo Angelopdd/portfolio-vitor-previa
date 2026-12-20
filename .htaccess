@@ -1,0 +1,64 @@
+# .htaccess do departamento web: modelo para hospedagem compartilhada (Hostinger: LiteSpeed/Apache).
+# Copie para site/.htaccess e troque etccode.com.br pelo host principal registrado em docs/seguranca.md.
+# Guia: skills/web-seguranca/references/hostinger.md. O seguranca_check.py confere este arquivo (linhas com # não contam).
+#
+# ETAPA 1 vale sempre. ETAPA 2 só depois de "HTTPS validado em <data>" em docs/seguranca.md
+# (web_rede.py cabecalhos https://etccode.com.br sem HDR-HTTPS ERRO). ETAPA 3 só depois de
+# "HTTPS estável desde <data>" (pelo menos 7 dias sem erro de certificado).
+# Rollback: renomeie site/.htaccess para site/.htaccess-desligado e publique (volta ao padrão da hospedagem).
+
+# ===== ETAPA 1: sempre =====
+Options -Indexes
+DirectoryIndex index.html
+
+# Arquivos ocultos (.git, .env…) e cópias de backup nunca são servidos; .well-known fica liberado (certificado SSL).
+RedirectMatch 404 "/\.(?!well-known/)"
+<FilesMatch "(\.(bak|old|orig|swp|sql|log|ini|sh|py|zip|tar|gz)|~)$">
+  Require all denied
+</FilesMatch>
+
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+  Header unset X-Powered-By
+</IfModule>
+
+# Cache: HTML sempre revalidado; CSS/JS 1 dia (sem versão no nome); mídia 30 dias; fonte 1 ano.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 0 seconds"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 day"
+  ExpiresByType text/javascript "access plus 1 day"
+  ExpiresByType application/javascript "access plus 1 day"
+  ExpiresByType image/avif "access plus 30 days"
+  ExpiresByType image/webp "access plus 30 days"
+  ExpiresByType image/jpeg "access plus 30 days"
+  ExpiresByType image/png "access plus 30 days"
+  ExpiresByType image/svg+xml "access plus 30 days"
+  ExpiresByType image/x-icon "access plus 30 days"
+  ExpiresByType video/mp4 "access plus 30 days"
+  ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>
+
+# ===== ETAPA 2: HTTPS e host único (tire o # só com "HTTPS validado em <data>" registrado) =====
+# A condição X-Forwarded-Proto evita laço de redirecionamento atrás do CDN da hospedagem.
+RewriteEngine On
+# RewriteCond %{HTTPS} off
+# RewriteCond %{HTTP:X-Forwarded-Proto} !https
+# RewriteRule ^ https://etccode.com.br%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://etccode.com.br%{REQUEST_URI} [L,R=301]
+
+# ===== ETAPA 3: HSTS (tire o # só com "HTTPS estável desde <data>" registrado; nunca preload sem decisão do dono) =====
+# <IfModule mod_headers.c>
+#   Header always set Strict-Transport-Security "max-age=31536000"
+# </IfModule>
+
+# ===== Opcional: CSP em observação (NÃO protege; só mostra no console o que seria bloqueado) =====
+# Use para montar a CSP real (references/csp-passo-a-passo.md). Proteção só existe com Content-Security-Policy sem -Report-Only.
+# <IfModule mod_headers.c>
+#   Header always set Content-Security-Policy-Report-Only "default-src 'self'; img-src 'self' data:; frame-ancestors 'self'"
+# </IfModule>

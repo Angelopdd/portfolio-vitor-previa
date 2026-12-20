@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://etccode.com.br/sitemap.xml

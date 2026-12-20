@@ -9,7 +9,12 @@
 <meta property="og:description" content="Estratégia, roteiro, edição e criatividade para transformar atenção em crescimento.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#050505">
-<link rel="icon" href="data:,">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://etccode.com.br/">
+<meta property="og:url" content="https://etccode.com.br/">
+<meta property="og:image" content="https://etccode.com.br/images/hero.jpg">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Vitor S.", "jobTitle": "Content Creator & Estrategista Digital", "url": "https://etccode.com.br/", "sameAs": ["https://instagram.com/vitooretc"]}</script>
 <script>document.documentElement.classList.add('js-reveal');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -203,6 +208,8 @@
       #menu-toggle:checked ~ .menu-toggle-btn span:nth-child(1){transform:translateY(6px) rotate(45deg)}
       #menu-toggle:checked ~ .menu-toggle-btn span:nth-child(2){opacity:0}
       #menu-toggle:checked ~ .menu-toggle-btn span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+      .menu-toggle-input{display:block;position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+      .menu-toggle-input:focus-visible + .menu-toggle-btn{outline:2px solid var(--ink);outline-offset:6px}
     }
 
     /* ---------- mobile layout fixes ---------- */
@@ -273,8 +280,8 @@
         <a href="#sobre">Sobre</a>
         <a href="#servicos">Serviços</a>
       </nav>
-      <input type="checkbox" id="menu-toggle" class="menu-toggle-input">
-      <label for="menu-toggle" class="menu-toggle-btn" aria-label="Abrir menu">
+      <input type="checkbox" id="menu-toggle" class="menu-toggle-input" aria-label="Abrir menu">
+      <label for="menu-toggle" class="menu-toggle-btn">
         <span></span><span></span><span></span>
       </label>
     </div>
@@ -287,6 +294,7 @@
       <a href="#servicos">Serviços</a>
     </nav>
   </header>
+  <main>
 
   <!-- ============ 01 · HERO ============ -->
   <section style="position:relative;padding:64px 0 96px">
@@ -780,6 +788,8 @@
       </div>
     </div>
   </section>
+
+  </main>
 
   <!-- ============ FOOTER ============ -->
   <footer style="border-top:1px solid rgba(237,235,230,.11);padding:56px 0 44px">
