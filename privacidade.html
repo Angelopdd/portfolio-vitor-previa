@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Política de privacidade e cookies (rascunho) — Vitor S.</title>
+<meta name="description" content="Rascunho em revisão da política de privacidade e cookies do portfólio de Vitor S.: o que o site coleta, para quê, com quem compartilha e como mudar a sua escolha.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#050505">
+<link rel="canonical" href="https://etccode.com.br/privacidade.html">
+<meta property="og:title" content="Política de privacidade e cookies — Vitor S.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://etccode.com.br/privacidade.html">
+<meta property="og:image" content="https://etccode.com.br/images/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,300..800;1,62..125,300..700&family=Instrument+Serif:ital@0;1&display=swap">
+<style>
+  :root{--bg:#050505;--panel:#0A0A0A;--ink:#EDEBE6;--ink-2:#B4B1AA;--dim:#8E8B84;--line:rgba(237,235,230,.11);--line-2:rgba(237,235,230,.22);--accent:#E8502A}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,"Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;
+    padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+  ::selection{background:var(--accent);color:#050505}
+  a{color:var(--ink);text-underline-offset:3px;transition:color .35s ease}
+  a:hover{color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+  .lbl{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);font-weight:500;line-height:1.4}
+  .nav{position:sticky;top:0;z-index:60;background:rgba(5,5,5,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+  .nav-in{max-width:1440px;margin:0 auto;padding:0 88px;height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .wordmark{font-size:16px;letter-spacing:.12em;font-weight:600;color:var(--ink);text-decoration:none}
+  .wordmark:hover{color:var(--ink)}
+  .voltar{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ink);border:1px solid var(--line-2);padding:11px 20px;text-decoration:none}
+  .voltar:hover{border-color:var(--accent);color:var(--accent)}
+  .wrap{max-width:1440px;margin:0 auto;padding:0 88px}
+  .doc{max-width:760px;padding:96px 0 120px}
+  .rasc{border:1px solid rgba(232,80,42,.55);background:rgba(232,80,42,.07);padding:16px 20px;color:var(--ink);font-size:14px;line-height:1.6}
+  .rasc b{color:var(--accent);letter-spacing:.16em;text-transform:uppercase;font-size:11.5px;display:block;margin-bottom:4px}
+  h1{margin:48px 0 0;font-size:64px;line-height:1.02;letter-spacing:-.035em;font-weight:500}
+  h1 .serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+  .sub{margin-top:22px;color:var(--ink-2);font-size:17px;line-height:1.65}
+  h2{margin:72px 0 0;font-size:26px;line-height:1.2;letter-spacing:-.015em;font-weight:500;scroll-margin-top:100px}
+  h2 .n{display:block;font-size:11.5px;letter-spacing:.2em;color:var(--accent);font-weight:500;margin-bottom:12px}
+  p,li{color:var(--ink-2);font-size:16px;line-height:1.7}
+  p{margin:16px 0 0}
+  ul{margin:16px 0 0;padding-left:20px}
+  li+li{margin-top:8px}
+  strong{color:var(--ink);font-weight:600}
+  .falta{color:#F2A58E;background:rgba(232,80,42,.1);padding:0 4px}
+  .nota{border-left:2px solid var(--accent);padding:4px 0 4px 16px;margin-top:20px;font-size:14px}
+  .tab{width:100%;margin-top:20px;overflow-x:auto;border:1px solid var(--line)}
+  table{border-collapse:collapse;width:100%;min-width:560px;font-size:14px;line-height:1.5}
+  th,td{text-align:left;vertical-align:top;padding:12px 14px;border-bottom:1px solid var(--line);color:var(--ink-2)}
+  th{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--dim);font-weight:500}
+  td:first-child{color:var(--ink)}
+  tr:last-child td{border-bottom:0}
+  .bt{display:inline-flex;align-items:center;justify-content:center;margin-top:20px;min-height:46px;padding:12px 22px;background:transparent;color:var(--ink);border:1px solid rgba(237,235,230,.35);
+    font:inherit;font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;cursor:pointer;text-decoration:none}
+  .bt:hover{border-color:var(--accent);color:var(--accent)}
+  footer{border-top:1px solid var(--line);padding:40px 0 44px}
+  footer .in{display:flex;justify-content:space-between;align-items:center;gap:12px 32px;flex-wrap:wrap}
+  footer a{text-decoration:none}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+  @media (max-width:1180px){.nav-in,.wrap{padding:0 56px}}
+  @media (max-width:720px){
+    .nav-in{padding:0 24px;height:64px}.wrap{padding:0 24px}
+    .voltar{padding:10px 14px;font-size:10.5px}
+    .doc{padding:56px 0 88px}
+    h1{font-size:40px;margin-top:36px}
+    .sub{font-size:16px}
+    h2{font-size:22px;margin-top:56px}
+    p,li{font-size:15px}
+  }
+</style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-in">
+      <a href="./" class="wordmark">VITOR S.</a>
+      <a href="./" class="voltar">Voltar ao portfólio</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <article class="doc">
+      <div class="rasc" role="note"><b>Rascunho em revisão</b>Este texto ainda está sendo revisado pelo responsável pelo site e pela assessoria jurídica dele. Os trechos marcados como “falta” serão completados antes da versão final.</div>
+
+      <h1>Política de privacidade <span class="serif">e cookies</span></h1>
+      <p class="sub">Este é o portfólio de Vitor S. Aqui você encontra, em linguagem simples, o que o site coleta, para quê, com quem compartilha e como mudar a sua escolha sobre cookies.</p>
+      <p class="lbl" style="margin-top:28px">Última atualização: 21/12/2026 (rascunho)</p>
+
+      <h2 id="responsavel"><span class="n">01</span>Quem é o responsável</h2>
+      <p>O responsável pelos dados tratados neste site é <strong>Vitor S.</strong> <span class="falta">[FALTA: nome completo ou razão social e CPF ou CNPJ do responsável]</span></p>
+      <p>Contato para assuntos de privacidade e dados pessoais: <span class="falta">[FALTA: canal oficial para pedidos sobre dados pessoais (pendência jurídica 3); o e-mail do rodapé, vitoretcpro@hotmail.com, é uma opção a confirmar]</span></p>
+
+      <h2 id="dados"><span class="n">02</span>Quais dados o site coleta</h2>
+      <p>O site não tem formulário nem área de login. Ele não pede seu nome, e-mail ou telefone.</p>
+      <ul>
+        <li><strong>Meta Pixel, só se você aceitar os cookies de marketing.</strong> Registra que você visitou a página e se clicou em um botão do WhatsApp (topo, rodapé ou botão flutuante). Junto com cada registro, seu navegador envia à Meta dados técnicos, como endereço IP, tipo de navegador e dispositivo e a página visitada, além dos cookies <code>_fbp</code> e, se você chegou por um anúncio, <code>_fbc</code>. Sem o seu aceite, o Pixel não é carregado.</li>
+        <li><strong>Sua escolha sobre cookies.</strong> Fica guardada só no seu navegador (armazenamento local do site), para não perguntar de novo a cada visita.</li>
+        <li><strong>Fontes do Google.</strong> As fontes do texto são carregadas dos servidores do Google, que recebem o endereço IP do seu navegador.</li>
+        <li><strong>Vídeos do YouTube.</strong> Alguns vídeos são exibidos com o player do YouTube (Google), que pode gravar cookies próprios e receber dados técnicos do seu navegador. <span class="falta">[FALTA: decisão do responsável sobre como tratar os vídeos do YouTube; ver nota abaixo]</span></li>
+        <li><strong>WhatsApp.</strong> Os botões do WhatsApp só abrem uma conversa com uma mensagem pronta. O que você escrever lá é tratado pelo WhatsApp (Meta) e pelo responsável pelo site, na conversa.</li>
+        <li><strong>Hospedagem.</strong> O provedor de hospedagem pode registrar dados técnicos de acesso, como endereço IP e data da visita. <span class="falta">[FALTA: nome do provedor, o que ele registra e por quanto tempo]</span></li>
+      </ul>
+      <p class="nota">Nota para a revisão: os players do YouTube usam o endereço youtube.com e carregam sem pedir aceite. Se a decisão for tratar esses cookies como não essenciais, é preciso trocar para o modo sem cookies do YouTube (youtube-nocookie.com) ou carregar o vídeo só depois de um clique. Isso não foi alterado nesta versão.</p>
+
+      <h2 id="finalidade"><span class="n">03</span>Para que os dados são usados</h2>
+      <ul>
+        <li><strong>Meta Pixel:</strong> medir visitas e cliques no WhatsApp para os anúncios do responsável na Meta (Facebook e Instagram). O clique no WhatsApp é contado como interesse, não como contato confirmado. Base legal: seu consentimento, que você pode retirar a qualquer momento.</li>
+        <li><strong>Escolha sobre cookies:</strong> lembrar o que você decidiu. É necessária para o aviso funcionar.</li>
+        <li><strong>Fontes, vídeos e hospedagem:</strong> exibir o site e os trabalhos do portfólio. <span class="falta">[FALTA: base legal definida pelo responsável e pelo jurídico]</span></li>
+      </ul>
+      <p class="nota">Nota para a revisão: o responsável escolheu o consentimento como base legal do Meta Pixel em 21/12/2026; a assessoria jurídica ainda não revisou (pendência jurídica 1).</p>
+
+      <h2 id="compartilhamento"><span class="n">04</span>Com quem os dados são compartilhados</h2>
+      <ul>
+        <li><strong>Meta Platforms:</strong> recebe os dados do Meta Pixel (só com o seu aceite) e as conversas do WhatsApp.</li>
+        <li><strong>Google:</strong> recebe dados técnicos ao carregar as fontes e os vídeos do YouTube.</li>
+        <li><strong>Provedor de hospedagem:</strong> entrega as páginas do site. <span class="falta">[FALTA: nome do provedor]</span></li>
+      </ul>
+      <p>Meta e Google podem tratar esses dados fora do Brasil. <span class="falta">[FALTA: como a transferência internacional é tratada (pendência jurídica 4)]</span></p>
+
+      <h2 id="prazo"><span class="n">05</span>Por quanto tempo</h2>
+      <ul>
+        <li><strong>Sua escolha sobre cookies:</strong> 180 dias. Depois disso, o site pergunta de novo. <span class="falta">[FALTA: confirmar o prazo (pendência jurídica 5)]</span></li>
+        <li><strong>Cookies <code>_fbp</code> e <code>_fbc</code>:</strong> até 90 dias no seu navegador. Eles são apagados se você recusar ou retirar o aceite.</li>
+        <li><strong>Dados recebidos pela Meta:</strong> <span class="falta">[FALTA: prazo de retenção definido nas configurações da conta do responsável e nos termos da Meta]</span></li>
+      </ul>
+
+      <h2 id="cookies"><span class="n">06</span>Cookies e a sua escolha</h2>
+      <p>Cookies de marketing ficam desligados até você escolher. Você pode aceitar ou recusar no aviso, e mudar de ideia quando quiser. Fechar o aviso sem escolher não ativa os cookies de marketing.</p>
+      <div class="tab" role="region" aria-label="Tabela de cookies" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Nome</th><th scope="col">Quem grava</th><th scope="col">Para quê</th><th scope="col">Duração</th><th scope="col">Tipo</th></tr></thead>
+          <tbody>
+            <tr><td><code>_fbp</code></td><td>Meta Pixel, só após o aceite</td><td>Identificar o navegador para medir anúncios</td><td>até 90 dias</td><td>Marketing</td></tr>
+            <tr><td><code>_fbc</code></td><td>Meta Pixel, só após o aceite e só se você veio de um anúncio</td><td>Ligar o clique no anúncio à visita</td><td>até 90 dias</td><td>Marketing</td></tr>
+            <tr><td>etc-escolha-cookies</td><td>Este site (armazenamento local do navegador)</td><td>Lembrar o seu aceite ou recusa</td><td>180 dias</td><td>Essencial</td></tr>
+            <tr><td>Cookies do YouTube</td><td>Google, ao carregar os players de vídeo</td><td>Definida pelo Google</td><td>Definida pelo Google</td><td><span class="falta">[FALTA: classificação]</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <a href="#cookies" class="bt" data-cookie-prefs>Preferências de cookies</a>
+
+      <h2 id="direitos"><span class="n">07</span>Seus direitos</h2>
+      <p>Pela Lei Geral de Proteção de Dados (Lei 13.709/2018, art. 18), você pode pedir, entre outros:</p>
+      <ul>
+        <li>confirmação de que seus dados são tratados e acesso a eles;</li>
+        <li>correção de dados incompletos, inexatos ou desatualizados;</li>
+        <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desconformidade com a lei;</li>
+        <li>eliminação dos dados tratados com base no seu consentimento;</li>
+        <li>informação sobre com quem os dados foram compartilhados;</li>
+        <li>revogação do consentimento a qualquer momento.</li>
+      </ul>
+      <p>Para retirar o aceite dos cookies de marketing, use o botão “Preferências de cookies”, no rodapé de cada página. Para os outros pedidos: <span class="falta">[FALTA: canal e prazo de resposta]</span></p>
+      <p class="nota">Nota para a revisão: confirmar se o público do site inclui menores de idade (pendência jurídica 6).</p>
+
+      <h2 id="mudancas"><span class="n">08</span>Mudanças nesta política</h2>
+      <p>Quando o site passar a usar outra ferramenta, esta página será atualizada e o aviso de cookies aparecerá de novo.</p>
+      <ul>
+        <li>21/12/2026: primeira versão (rascunho), com a chegada do Meta Pixel condicionado ao aceite.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap in">
+      <span class="lbl" style="font-size:10px">© 2026 Vitor S. — Todos os direitos reservados.</span>
+      <span style="display:flex;gap:24px;flex-wrap:wrap"><a href="./" class="lbl" style="font-size:10px;color:#B4B1AA">Portfólio</a><a href="privacidade.html#cookies" data-cookie-prefs class="lbl" style="font-size:10px;color:#B4B1AA">Preferências de cookies</a></span>
+    </div>
+  </footer>
+
+<script src="js/tracking.js?v=13" defer></script>
+</body>
+</html>
